@@ -4,6 +4,8 @@ lmvi runs a language model locally and shows, in a 3D window, which of its neuro
 
 It is written in C++ and Objective-C++ on top of [MLX](https://github.com/ml-explore/mlx), and reads the activations directly from the running model.
 
+A walk through the window, with Llama, Qwen, Mistral and a mixture of experts, is in [Watching Language Models Think in 3D](https://michael.vergoz.ch/posts/watching-language-models-think-in-3d).
+
 ![Qwen3.5 2B while it writes an answer. Each plane is a layer, and each point is a neuron.](docs/generating.png)
 
 ## Requirements
